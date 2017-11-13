@@ -6,7 +6,6 @@ This folder collects the script with new python version(3+). The original versio
 Usage
 ---
 #### Download data
-Please make sure you have cURL installed
 ```bash
 # Download the whole latest data set
 python2.7 download.py
@@ -18,14 +17,12 @@ python2.7 download.py -c bedroom
 python2.7 download.py -c test
 ```
 
-View the lmdb content
-
+# View the lmdb content
 ```bash
 python2.7 data.py view <image db path>
 ```
 
-Export the images to a folder
-
+# Export the images to a folder
 ```bash
 python2.7 data.py export <image db path> --out_dir <output directory>
 ```
