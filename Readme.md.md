@@ -17,3 +17,25 @@ python2.7 download.py -c bedroom
 # Download testing set
 python2.7 download.py -c test
 ```
+
+View the lmdb content
+
+```bash
+python2.7 data.py view <image db path>
+```
+
+Export the images to a folder
+
+```bash
+python2.7 data.py export <image db path> --out_dir <output directory>
+```
+
+### Example:
+
+Export all the images in valuation sets in the current folder to a
+"data"
+subfolder.
+
+```bash
+python2.7 data.py export *_val_lmdb --out_dir data
+```
