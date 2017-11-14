@@ -10,4 +10,7 @@ In GAN territories, the collapse problem and instability are the fatal issue. Af
 
 Experiment
 ---
-However, after observing the WGAN process, three disadvantages that I try to solve. First, the speed of convergence is slow. Second, the measure term (Earth-Mover distance) is a typical function which is sharp in the center of coordinate. This kinds of function might cause some issue (for example, it cannot derivative smoothly). Third, with considering the gradient penalty, you should make the whole process go through discriminator for 3 times which is time consuming. 
+However, after observing the WGAN process, three disadvantages that I try to solve. 
+1. the speed of convergence is slow.     
+2. The measure term (Earth-Mover distance) is a typical function which is sharp in the center of coordinate. This kinds of function might cause some issue (for example, it cannot derivative smoothly). Maybe the other smoother function can be adopted.    
+3. With considering the gradient penalty, you should make the whole process go through discriminator for 3 times which is time consuming. A guessing is in my mind if we can reduce this process.     
