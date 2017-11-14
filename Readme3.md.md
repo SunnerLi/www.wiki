@@ -2,4 +2,4 @@
 
 Abstraction
 ---
-In this project, there're three contributions I have done. First, I merge the LSUN API and ensure the original function can work in python 3+ environment. Second, The WGAN and DCGAN are reproduced toward MNIST. At last, I try to do the experiments toward the disadvantage of WGAN. Unfortunately, **the idea cannot improve the pros of the architecture**. 
+In this project, there're three contributions I have done. First, I merge the LSUN API and ensure the original function can work in python 3+ environment. Second, The WGAN and DCGAN are reproduced toward MNIST. At last, I try to do the experiments toward the disadvantage of WGAN. Unfortunately, **the idea cannot improve the pros of the architecture**. You can see the LSUN in the wrapper [folder](https://github.com/SunnerLi/www/tree/master/wrapper/lsun). After you run `train_mnist.py`, `train_lsun.py` or `train_celeba.py`, the corresponding training process will be started. The following section will introduce my experiments.     
