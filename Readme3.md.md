@@ -6,4 +6,8 @@ In this project, there're three contributions I have done. First, I merge the LS
 
 Introduction
 ---
-In GAN territories, the collapse problem and instability are the fatal issue. After a year, DCGAN was purposed which try to solve this problem. However, there're two problems: First, You should be very carefully to design the architecture, or it cannot converge; collapse problem still cannot be solved. 
+In GAN territories, the collapse problem and instability are the fatal issue. After a year, DCGAN was purposed which try to solve this problem. However, there're two problems: First, You should be very carefully to design the architecture, or it cannot converge; collapse problem still cannot be solved. As the result, WGAN was purpose in the early of 2017. It successfully solve the collapse problem (no problem until now). 
+
+Experiment
+---
+However, after observing the WGAN process, three disadvantages that I try to solve. First, the speed of convergence is slow. Second, the measure term (Earth-Mover distance) is a typical function which is sharp in the center of coordinate. This kinds of function might cause some issue (for example, it cannot derivative smoothly). Third, with considering the gradient penalty, you should make the whole process go through discriminator for 3 times which is time consuming. 
