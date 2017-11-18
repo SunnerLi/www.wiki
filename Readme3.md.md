@@ -39,4 +39,6 @@ I do the three experiments:
 ![](https://github.com/SunnerLi/www/blob/master/img/loss2.jpg)
 ![](https://github.com/SunnerLi/www/blob/master/img/loss3.jpg)
 
-Actually, they are whole failed. The above three image shows the loss curve toward each experiments. As you can see, they cannot converge eventually.  
+Actually, they are whole failed. The above three image shows the loss curve toward each experiments. As you can see, they cannot converge eventually. And the following shows the image they generated. They cannot capture the distribution of real data. What's worse, there's some kinds of collapse problem.    
+
+![](https://github.com/SunnerLi/www/blob/master/img/generate_result.jpg)
