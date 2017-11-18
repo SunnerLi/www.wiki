@@ -15,4 +15,8 @@ However, after observing the WGAN process, three disadvantages that I try to sol
 2. The measure term (Earth-Mover distance) is a typical function which is sharp in the center of coordinate. This kinds of function might cause some issue (for example, it cannot derivative smoothly). Maybe the other smoother function can be adopted.    
 3. With considering the gradient penalty, you should make the whole process go through discriminator for 3 times which is time consuming. A guessing is in my mind if we can reduce this process.     
 
+![](https://github.com/SunnerLi/www/blob/master/img/curve1.jpg)
+
 In original WGAN, the earth-mover distance is adopted to give the meaningful loss toward the training. The shape of earth-mover shows at the above image. On the other hand, I purpose the improvement curve which is shown at below. Through it goes through the non-linear transformation toward the original function curve, it still obey the definition of Lipschitz function.    
+
+![](https://github.com/SunnerLi/www/blob/master/img/curve2.jpg)
