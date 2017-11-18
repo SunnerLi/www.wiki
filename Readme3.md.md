@@ -1,5 +1,10 @@
 # WGAN-tensorlayer
 
+[![Packagist](https://img.shields.io/badge/Tensorflow-1.3.0-yellow.svg)]()
+[![Packagist](https://img.shields.io/badge/Tensorlayer-1.6.4-blue.svg)]()
+[![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
+[![Packagist](https://img.shields.io/badge/OpenCV-3.1.0-green.svg)]()
+
 ![](https://github.com/SunnerLi/www/blob/master/img/curve_merge.png)
 
 Abstraction
