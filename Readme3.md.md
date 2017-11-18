@@ -33,4 +33,10 @@ Result
 I do the three experiments:
 1. First, in WGAN training process, you should clip the weight to the specific section (-c, +c). This action is similar to regularize the weights. As the result, I try to remove the gradient penalty but just doing l2 normalization toward the weights. 
 2. I implement the non-linear transformation toward gradient penalty term, and does the other work as origin. 
-3. At last, I purpose an idea of merge. For the gradient penalty process, you should create the combination of noise and actual image. Next, you should make it go through the discriminator which costs the extra computation time. I simplified the combination term and just use the combination of origin batch data to compute the gradient directly.    
+3. At last, I purpose an idea of merge. For the gradient penalty process, you should create the combination of noise and actual image. Next, you should make it go through the discriminator which costs the extra computation time. I simplified the combination term and just use the combination of origin batch data to compute the gradient directly.   
+
+![](https://github.com/SunnerLi/www/blob/master/img/loss1.jpg)
+![](https://github.com/SunnerLi/www/blob/master/img/loss2.jpg)
+![](https://github.com/SunnerLi/www/blob/master/img/loss3.jpg)
+
+Actually, they are whole failed. The above three image shows the loss curve toward each experiments. As you can see, they cannot converge eventually.  
