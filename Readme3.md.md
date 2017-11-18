@@ -20,3 +20,8 @@ However, after observing the WGAN process, three disadvantages that I try to sol
 In original WGAN, the earth-mover distance is adopted to give the meaningful loss toward the training. The shape of earth-mover shows at the above image. On the other hand, I purpose the improvement curve which is shown at below. Through it goes through the non-linear transformation toward the original function curve, it still obey the definition of Lipschitz function.    
 
 ![](https://github.com/SunnerLi/www/blob/master/img/curve2.jpg)
+
+This kind of function has three properties:
+1. It's continuous at anywhere
+2. It can restrict the revised value with upper limit of 1
+3. The function form is similar to gaussian    
