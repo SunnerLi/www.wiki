@@ -1,5 +1,7 @@
 LSUN Dataset Wrapper
 ---
+[![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
+[![Packagist](https://img.shields.io/badge/OpenCV-3.1.0-brightgreen.svg)]()
 
 This folder collects the script with new python version(3+). The original version is [here](https://github.com/fyu/lsun). I merge `download.py` which is written by [dalematt](https://github.com/fyu/lsun/issues/5). The generated images will locate in `../data/lsun/` folder.    
 
